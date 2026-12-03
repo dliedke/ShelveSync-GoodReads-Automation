@@ -10,7 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="extension\**;host\*.bat;host\*.ps1;install.ps1;.gitignore" />
+    <None Include="extension\**;host\*.bat;host\*.ps1;install.ps1;README.md;.gitignore" />
   </ItemGroup>
 
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
