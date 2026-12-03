@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Goodreads Cookie for Kindle",
+  "version": "1.2",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhZMl8gO+QzkUODnsB4U7S/wijXPYwy4ylf/6E4z13c6N5+nR6z89K47S+YTbKCWq2pVs/Jvcy1O6MbgPdsSxVWU304FqbDA/VmTFskFdjnyM7YlZrG5zZzN5vt/XeiigtQCaXUhJRHakeXyzn7wx8Ij8e9tna3r48GR7TNihQajd8tIfWyt8jOX0tc/aMg9t61oKR09zYGemU3kZYgedVgc0YU79CwBeoP3numur7PR1N3kQTDt0OQXpDWeBDM5hmxzD1DC55Up0ci2NuXWI69v+Otic1326goYS+cjPW0nOQzWYbDtVLOnjgTerHbBiMlqeVjbqZK+eD17nqKlROwIDAQAB",
+  "permissions": [
+    "cookies",
+    "nativeMessaging",
+    "notifications"
+  ],
+  "host_permissions": [
+    "*://*.goodreads.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "Send Goodreads cookie to Kindle"
+  }
+}

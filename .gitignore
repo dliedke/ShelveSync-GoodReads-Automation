@@ -1,0 +1,16 @@
+# Secrets / machine-specific files
+shelfsync_config*
+*.bak.lua
+goodreadssync_settings.lua
+host/*.json
+*.pem
+*.key
+*.pfx
+.env*
+
+# Visual Studio / build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
